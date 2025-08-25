@@ -1,14 +1,26 @@
+/* Estilos para el portafolio */
+/* Para saber sobre mas colores
+https://www.w3schools.com/colors/colors_picker.asp
+https://coolors.co/
+https://color.adobe.com/pt/create/color-wheel
+https://colorhunt.co/
+
+*/
+
 body{
     background-color: black;
     color: white;
 }
 h1{
-    font-size: 36px;
+    font-weight: bold; /* Hace que el texto sea negrita */
+    font-size: 36px; /* Tamaño de la fuente */
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     color: white;
 }
-strong{
-    color: #22D4FD;
+span{
+    color: #22D4FD; /* Cambia el color del texto a un tono de azul */
+    border: 1px solid #22D4FD; /* Agrega un borde de 1px solid de color azul */
+    padding: 10px; /* Agrega un espacio interno de 10px */
 }
 
 p{
